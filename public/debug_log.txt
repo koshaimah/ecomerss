@@ -1,0 +1,6 @@
+Checkout Started at 2025-12-30 20:19:35
+Order Inserted ID: 7
+Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
+Checkout Started at 2025-12-30 20:20:35
+Order Inserted ID: 8
+Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'
